@@ -1,0 +1,51 @@
+{
+  "release_type": "public reading working-paper deposit; not external peer review",
+  "source_revision": "2026-11-09",
+  "files": [
+    {
+      "path": "documents/crypto-agent-payments-market-report-ru.docx",
+      "sha256": "60bbc1304acca4204ddffe1413b4e250652f16c1b52d29aa8b4d349c92feab65",
+      "bytes": 1677805
+    },
+    {
+      "path": "documents/crypto-agent-payments-market-report-ru.pdf",
+      "sha256": "df52373e42f56d0013c3b8bbf94e6635916e011c2e81f274338f4f53f1e1f8be",
+      "bytes": 2281117
+    },
+    {
+      "path": "documents/crypto-agent-payments-paper-en.docx",
+      "sha256": "5d74a17676632b8269e9815fef0a5ef8b3ad4b70ba64dca96d2f03a9b16e1402",
+      "bytes": 750192
+    },
+    {
+      "path": "documents/crypto-agent-payments-paper-en.pdf",
+      "sha256": "ac3113715d28631bf193a827537a1fc3b09f1b05975f431b6e73ccc7bda598f2",
+      "bytes": 935675
+    },
+    {
+      "path": "documents/crypto-agent-payments-paper-ru.docx",
+      "sha256": "28455baa100bbd5f9b580cb9732fe5ceda2d9b143b9bf4ef621c313dd75a6485",
+      "bytes": 736823
+    },
+    {
+      "path": "documents/crypto-agent-payments-paper-ru.pdf",
+      "sha256": "a729c050a3abd0ce34e20a9bac861b8335945f0f9dc91f3f02c1aa4b662bacc2",
+      "bytes": 1039835
+    },
+    {
+      "path": "README.md",
+      "sha256": "8b7c896a093689bb041831c890256144f79171aa51fabc9a66193c2e4b05e48f",
+      "bytes": 4874
+    },
+    {
+      "path": "SOURCES.md",
+      "sha256": "e7acd518487867d20638bcb7376bf01b08f0b560d17ace682f292c2b59e6d4d8",
+      "bytes": 34817
+    },
+    {
+      "path": "sources.json",
+      "sha256": "b371b0a88b010d525828e72fd6dc161e56aa0ca50423759cb4b0622e00db54d5",
+      "bytes": 53229
+    }
+  ]
+}

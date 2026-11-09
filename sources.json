@@ -1,0 +1,1709 @@
+{
+  "scope": "Exact URLs from the baseline register, revised primary-source registers and final manuscripts. A URL is not an independent study or an archived version. This release does not redistribute third-party source bodies.",
+  "sources": [
+    {
+      "url": "https://acpr.banque-france.fr/fr/actualites/attentes-de-lacpr-en-vue-de-lagrement-en-qualite-detablissement-de-paiement-des-prestataires-offrant",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://ap2-protocol.org/ap2/implementation_considerations/",
+      "appears_in": [
+        "market-report-ru.md",
+        "revision source register: security; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://ap2-protocol.org/ap2/security_and_privacy_considerations/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: security; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://ap2-protocol.org/ap2/specification/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "revision source register: security; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?type=http&limit=100&offset=0",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://api.corbits.dev/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/valory-xyz/autonolas-marketplace/git/trees/main?recursive=1",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://api.parliament.uk/procedure/WorkPackages/8114",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://api.subgraph.autonolas.tech/api/proxy/marketplace-gnosis",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://apify.com/contact",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://app.virtuals.io/terms_of_use.pdf",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.25876",
+      "appears_in": [
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2507.19550v1",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2603.01179v2",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2604.03733v1",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "manuscript-en.md",
+        "manuscript-ru.md",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2606.25876v1",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2606.25876v2",
+      "appears_in": [
+        "manuscript-en.md",
+        "manuscript-ru.md",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2607.00245v2",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "manuscript-en.md",
+        "manuscript-ru.md",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2607.12575v1",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "manuscript-en.md",
+        "manuscript-ru.md",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2608.01341v1",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2608.23858v1",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2609.00060v1",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2609.22076v1",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2609.22944v1",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2609.35886v1",
+      "appears_in": [
+        "manuscript-en.md",
+        "manuscript-ru.md",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://ask.gov.sg/mas/questions/clx8ktis400btryoze6894qcp",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://aslan.ma/agentpay",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://aslan.ma/fr",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-payments-is-now-generally-available-enabling-agents-to-transact-safely-and-autonomously-at-scale/",
+      "appears_in": [
+        "market-report-ru.md",
+        "revision source register: landscape; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/platforms/google-pay/agent-payments-protocol-fido-alliance/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://botpay.money/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://breez.technology/report/agentic-coding/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://cashu.space/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://centralbank.ae/en/licensing",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://codespar.dev/gate",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://corbits.com/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://developers.cloudflare.com/agents/tools/payments/x402/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://developers.openai.com/commerce/guides/key-concepts",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://developers.openai.com/commerce/specs/checkout",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://developers.stellar.org/docs/build/agentic-payments/x402",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://dexter.cash/facilitator",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.0x.org/docs/introduction/develop-with-ai/autonomous-agent-payments",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.agentmail.to/integrations/mpp",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: landscape; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://docs.agentmail.to/integrations/x402",
+      "appears_in": [
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://docs.agentmail.to/x402",
+      "appears_in": [
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://docs.ai.quantozpay.com/x402/overview/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.apify.com/agents/payments",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: landscape; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/payments-how-it-works.html",
+      "appears_in": [
+        "market-report-ru.md",
+        "revision source register: landscape; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://docs.bankofai.io/BANK-OF-AI/Intro/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.bankofai.io/changelog/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.bankofai.io/x402/faq/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.bankofai.io/zh-Hans/x402/faq/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.cdp.coinbase.com/agentic-wallet/mcp/faq",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.cdp.coinbase.com/wallets/using-wallets/create-and-manage-wallets",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.cdp.coinbase.com/x402/buyer/discover-services",
+      "appears_in": [
+        "manuscript-en.md",
+        "manuscript-ru.md"
+      ]
+    },
+    {
+      "url": "https://docs.cdp.coinbase.com/x402/seller/facilitator",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: economics; read dates recorded separately",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://docs.cdp.coinbase.com/x402/support/faq",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://docs.codespar.dev/docs/concepts/gate",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.crossmint.com/agents/wallets/overview",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.daydreams.systems/docs/operate/facilitator",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.dexter.cash/docs/facilitator-and-chains/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.exa.ai/reference/mpp-guide",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.kobaru.io/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.kobaru.io/concepts/networks-assets",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.kobaru.io/integration/advanced-sdk",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.lightning.engineering/the-lightning-network/l402",
+      "appears_in": [
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://docs.nansen.ai/getting-started/agentic-payments/x402-payments.md",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.neutron.me/reference/mcp-overview",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.parallel.ai/integrations/agentic-payments",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.payai.network/project-info/official-links",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.payai.network/project-info/token-use-and-legal-disclaimer",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: economics; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://docs.payai.network/project-info/tokenomics",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.payai.network/x402/facilitators/pricing",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: economics; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://docs.payai.network/x402/supported-networks",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.paywithlocus.com/checkout/for-buyers",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.paywithlocus.com/features/wallets",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: landscape; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://docs.paywithlocus.com/wrapped-apis",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.paywithlocus.com/wrapped-apis/mpp",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: landscape; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://docs.primer.systems/facilitator.html",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.primer.systems/pr-token.html",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.privy.io/controls/policies/overview",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.privy.io/recipes/telegram-bot",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.privy.io/security/wallet-infrastructure/policy-and-controls",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.safe.global/advanced/smart-account-audits",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.safe.global/advanced/smart-account-modules",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.safe.global/home/ai-agent-quickstarts/agent-with-spending-limit",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: security; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens.md?agent-seller=seller",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.stripe.com/disputes/how-disputes-work",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.stripe.com/invoicing/overview",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.stripe.com/refunds",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.taskmarket.dev/reference/network",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "manuscript-en.md",
+        "manuscript-ru.md"
+      ]
+    },
+    {
+      "url": "https://docs.taskmarket.dev/smart-contracts/events",
+      "appears_in": [
+        "manuscript-en.md",
+        "manuscript-ru.md"
+      ]
+    },
+    {
+      "url": "https://docs.tempo.xyz/quickstart/connection-details",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "manuscript-en.md",
+        "manuscript-ru.md"
+      ]
+    },
+    {
+      "url": "https://docs.turnkey.com/features/policies/delegated-access/overview",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.turnkey.com/features/policies/overview",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: security; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://docs.turnkey.com/features/transaction-management",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://docs.turnkey.com/solutions/company-wallets/agentic-wallets",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: security; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://docs.turnkey.com/welcome",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1017/err.2026.10103",
+      "appears_in": [
+        "manuscript-en.md",
+        "manuscript-ru.md"
+      ]
+    },
+    {
+      "url": "https://eba.europa.eu/publications-and-media/press-releases/eba-advises-national-authorities-actions-take-end-transition-period-under-its-no-action-letter",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://eips.ethereum.org/EIPS/eip-8004",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://eips.ethereum.org/EIPS/eip-8183",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "manuscript-en.md",
+        "manuscript-ru.md",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1113/oj/eng",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1114-20240109",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1114",
+      "appears_in": [
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://explore.tempo.xyz/tx/0xb5b6d20bfda9556201143722c6bcbe96f22078d554ad3351dad811972e18768d",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://facilitator.payai.network/pricing",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://facilitator.questflow.ai/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://fintrac-canafe.canada.ca/msb-esm/reg-eng",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://fintrac-canafe.canada.ca/msb-esm/reg-eng.csv",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://fiuindia.gov.in/files/Downloads/Downloads.html",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://fluxapay.xyz/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://getalby.com/ai",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/AEON-Project/agent-pay",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/FluxA-Agent-Payment/FluxA-AI-Wallet-MCP",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/Neutronpay/neutron-mcp",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/OpenZeppelin/relayer-plugin-x402-facilitator",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/Vellar-Wallet/vellar-facilitator",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/Vellar-Wallet/vellar-facilitator/blob/main/docs/mainnet-evidence.md",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://github.com/Virtual-Protocol/acp-node-v2/blob/392dcc6eb17a6884c214c21aff31afa1b99f45ae/src/core/acpAbi.ts",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "manuscript-en.md",
+        "manuscript-ru.md",
+        "market-report-ru.md",
+        "revision source register: security; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://github.com/coinbase/x402",
+      "appears_in": [
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://github.com/faremeter/faremeter",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/faremeter/marketplace",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/getAlby/mcp",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/getAlby/paidmcp/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/google-agentic-commerce/AP2",
+      "appears_in": [
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://github.com/hitakshiA/pinout",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/kato9292929/x402-Autonomous-Agent-",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/lightninglabs/L402/blob/master/protocol-specification.md",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/lightninglabs/aperture",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/lightninglabs/lightning-agent-tools",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/lightninglabs/lightning-agent-tools/blob/main/README.md",
+      "appears_in": [
+        "market-report-ru.md",
+        "revision source register: landscape; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://github.com/umangbuilds/moltpe-agent-payments",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/valory-xyz/autonolas-aip/blob/main/content/aips/aip-5/automate_relayer_marketplace.md",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/valory-xyz/autonolas-aip/blob/main/content/aips/aip-6/buy_back_and_burn.md",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: economics; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://github.com/valory-xyz/autonolas-marketplace/blob/64d8dba33e60860644bdda6f57ffc98057fa27e7/contracts/BalanceTrackerBase.sol",
+      "appears_in": [
+        "manuscript-en.md",
+        "manuscript-ru.md"
+      ]
+    },
+    {
+      "url": "https://github.com/valory-xyz/autonolas-marketplace/blob/64d8dba33e60860644bdda6f57ffc98057fa27e7/contracts/mechs/native/BalanceTrackerFixedPriceNative.sol",
+      "appears_in": [
+        "manuscript-en.md",
+        "manuscript-ru.md"
+      ]
+    },
+    {
+      "url": "https://github.com/x402-foundation/x402/blob/51a0664c2b7826e3cb02595481eb6848a1b11815/specs/x402-specification-v2.md",
+      "appears_in": [
+        "manuscript-ru.md",
+        "market-report-ru.md",
+        "revision source register: security; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://github.com/x402-foundation/x402/blob/main/specs/x402-specification-v2.md",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/x402-foundation/x402/security/advisories/GHSA-3j63-5h8p-gf7c",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://github.com/x402-foundation/x402/security/advisories/GHSA-qr2g-p6q7-w82m",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://hedera.com/blog/introducing-hedera-agent-accounts/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: landscape; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://hedera.com/blog/x402-bounty-on-hedera-winners-announced/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://innovationlab.fetch.ai/news",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://innovationlab.fetch.ai/resources/docs/agent-transaction/agent-payment-protocol",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://lightning.engineering/posts/2026-07-21-wavelength-launch/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: landscape; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://ln.bot/docs",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: economics; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://ln.bot/docs/api",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: economics; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://mainnet.base.org",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://merit.systems/terms",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://mpp.dev/",
+      "appears_in": [
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://mpp.dev/api/services",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "manuscript-en.md",
+        "manuscript-ru.md"
+      ]
+    },
+    {
+      "url": "https://nevermined.ai/nevermined-pay/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://nevermined.ai/pricing/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: economics; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://news.fuse.io/fuse-integrates-x402-connecting-ai-agents-to-real-world-payments/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: landscape; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://ofac.treasury.gov/faqs/560",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://ofac.treasury.gov/system/files/126/virtual_currency_guidance_brochure.pdf",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://olas.network/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: economics; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://olas.network/blog/lower-emissions",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://olas.network/blog/pace",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://olas.network/data",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "manuscript-en.md",
+        "manuscript-ru.md"
+      ]
+    },
+    {
+      "url": "https://olas.network/faq",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://olas.network/olas-token",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://operate.olas.network/contracts",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://os.virtuals.io/acp/concepts",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: economics; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://os.virtuals.io/acp/overview",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://pay.sh/docs",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://payai.network/developers",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://payai.network/terms-of-service",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://paymentauth.org/draft-httpauth-payment-01.html",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: security; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://portal.thirdweb.com/x402/facilitator",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000013.000067507.html",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://questflow.ai/customers/x402/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Virtual-Protocol/acp-node-v2/392dcc6eb17a6884c214c21aff31afa1b99f45ae/src/core/constants.ts",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ethereum/ERCs/master/ERCS/erc-8183.md",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "revision source register: security; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/valory-xyz/autonolas-marketplace/64d8dba33e60860644bdda6f57ffc98057fa27e7/contracts/BalanceTrackerBase.sol",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/valory-xyz/autonolas-marketplace/64d8dba33e60860644bdda6f57ffc98057fa27e7/contracts/mechs/native/BalanceTrackerFixedPriceNative.sol",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://research.google/pubs/macaroons-cookies-with-contextual-caveats-for-decentralized-authorization-in-the-cloud/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://rpc.gnosischain.com",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://rpc.tempo.xyz",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU5805_lMTYNK.pdf?source=pqals",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://solana.com/docs/payments/agentic-payments/mpp",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://solana.com/docs/payments/agentic-payments/x402",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://solana.com/news/solana-foundation-launches-pay-sh-in-collaboration-with-google-cloud",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://stableenrich.dev/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://stack.olas.network/mech-client/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://stack.olas.network/protocol/tokenomics/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://stake.primer.systems/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: economics; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://taskmarket.dev/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://taskmarket.dev/tasks/0x6c71fea1caf7b3466f5dd2d89e82e25b400c0bf43736dfa819e2b9042edbff4a",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "manuscript-en.md",
+        "manuscript-ru.md",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://taskmarket.dev/tasks/0x6c71fea1caf7b3466f5dd2d89e82e25b400c0bf43736dfa819e2b9042edbff4a?artifact=63b9e4db-1bf6-4cec-b425-9f02599abbd7",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://thirdweb.com/pricing",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://uscode.house.gov/us/usc/119-124/t12/s5902/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://uscode.house.gov/us/usc/119-124/t12/s5903/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://uscode.house.gov/us/usc/119-124/t15/s7001/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "manuscript-en.md",
+        "manuscript-ru.md",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://virtuals.substack.com/p/virtuals-monthly-update-january-2025",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://voltage.cloud/blog/voltage-agent-skill-pack",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://wavelength.lightning.engineering/concepts/lightning-payments-are-swaps/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://wavelength.lightning.engineering/concepts/networks-and-config/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://wavelength.lightning.engineering/introduction/the-wavelength-system/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://whitepaper.virtuals.io/about-virtuals-1/usdvirtual-tokenomics",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://whitepaper.virtuals.io/about-virtuals-1/usdvirtual-tokenomics/token-distribution",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://whitepaper.virtuals.io/acp/acp-changelogs.md",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.adgm.com/media/announcements/adgm-fsra-finalises-regulatory-framework-for-regulated-activities-involving-fiat-referenced-tokens",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://www.agentmail.to/legal/terms",
+      "appears_in": [
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://www.atoncorp.com/press-view/122",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.bankofai.io/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.bis.org/publications/working-paper-1359-anatomy-stablecoin-transactions.pdf",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "manuscript-en.md",
+        "manuscript-ru.md",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://www.blockoville.com/home",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://www.blockoville.com/legal/terms-and-conditions.pdf",
+      "appears_in": [
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C2EF22C4CD9513A9A6459D10680A5D12/S1867299X26101032a.pdf/ai_agents_in_payments_applications_risks_and_regulations.pdf",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://www.coinbase.com/legal/developer-platform/terms-of-service",
+      "appears_in": [
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://www.daydreams.systems/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/registration-under-mlrs-ahead-new-fsma-regime",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.fca.org.uk/news/statements/fca-sets-out-expectations-uk-cryptoasset-businesses-complying-travel-rule",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.fca.org.uk/publications/consultation-papers/cp26-36-cryptoasset-perimeter-guidance",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://www.fca.org.uk/publications/policy-statements/ps26-18-cryptoasset-perimeter-guidance",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.fi.ee/en/news/transitional-period-providers-crypto-asset-services-ending",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.fi.ee/et/investeerimine/kruptovarateenuse-osutaja",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.fincen.gov/resources/statutes-regulations/administrative-rulings/application-fincens-regulations-virtual",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.fincen.gov/system/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://www.fincen.gov/system/files/2024-12/Alert-FinCEN-Scams-FINAL508.pdf",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.fincen.gov/system/files/administrative_ruling/FIN-2014-R012.pdf",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.fincen.gov/system/files/shared/FIN-2013-G001.pdf",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.fma.gv.at/wp-content/plugins/dw-fma/download.php?d=7440",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/policy-note-draft-statutory-instrument-amending-the-cryptoasset-regulations",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-10/html/2026-06963.htm",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-23/html/2026-21706.htm",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://www.hkma.gov.hk/eng/key-functions/international-financial-centre/stablecoin-issuers/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://www.iana.org/assignments/http-authschemes",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.ietf.org/archive/id/draft-blake-bmwg-agent-payment-measurement-00.html",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://www.info.gov.hk/gia/general/202611/04/P2026110400341p.htm",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://www.kobaru.io/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.kobaru.io/terms",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2026/102/made/data.html",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://www.mas.gov.sg/news/media-releases/2024/mas-expands-scope-of-regulated-payment-services",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://www.mas.gov.sg/news/media-releases/2025/mas-clarifies-regulatory-regime-for-digital-token-service-providers",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-consults-on-legislative-amendments-to-implement-stablecoin-regulatory-framework",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://www.orthogonal.com/blog/agentmail-email-inboxes-for-ai-agents",
+      "appears_in": [
+        "market-report-ru.md",
+        "revision source register: landscape; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://www.orthogonal.com/docs/concepts/pricing",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.orthogonal.com/docs/payments",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: economics; read dates recorded separately",
+        "revision source register: landscape; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://www.orthogonal.com/terms",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.paratro.com/ko",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2308131&lang=2&reg=48",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.primer.systems/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.quantoz.com/contact/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc9334.html",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.trmlabs.com/trm-tech-blog/whos-actually-paying-measuring-ai-agent-payments-onchain",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md",
+        "revision source register: sources; read dates recorded separately"
+      ]
+    },
+    {
+      "url": "https://www.valory.xyz/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://www.vara.ae/en/licenses-and-register/licence-applications/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026",
+        "market-report-ru.md"
+      ]
+    },
+    {
+      "url": "https://www.w3.org/TR/2025/REC-vc-data-model-2.0-20250515/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://x402.africa/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://x402jp.com/",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    },
+    {
+      "url": "https://x402jp.com/about.html",
+      "appears_in": [
+        "baseline source register; observed 8 November 2026"
+      ]
+    }
+  ]
+}
